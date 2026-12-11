@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "سلمونی",
+    "slug": "salmoni-mobile",
+    "scheme": "salmoni",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.example.salmoni"
+    },
+    "android": {
+      "package": "com.example.salmoni",
+      "edgeToEdgeEnabled": true
+    },
+    "plugins": [
+      "expo-router"
+    ]
+  }
+}
